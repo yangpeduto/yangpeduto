@@ -22,5 +22,5 @@ TypeScript, React, Vite, Node.js, Python, Docker, Render. KI und Daten: Gemini, 
 
 ## Kontakt
 
-- Portfolio: https://yang-portfolio-five.vercel.app
+- Portfolio: https://yangpeduto.me
 - Ich suche Hackathons und Teams zum Bauen. Schreib mir gern.
